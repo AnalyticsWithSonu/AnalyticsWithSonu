@@ -1,12 +1,19 @@
 <h1 align="center">Hi 👋, I'm Sonu Gouda</h1>
-<h3 align="center">A Passionate Data Analytics Aspirant || Exploring Data Science || SQL || Python || Power BI || Turning Data into Insights | From India 🇮🇳</h3>
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/5556a4747a42101e13106b2bc755eb96.gif">
+
+
+
 <p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Think+-+Code+-+Debug+-+Deploy+-+Loop" alt="Typing SVG" /></a></p>
 
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=analyticswithsonu&label=Profile%20views&color=0e75b6&style=flat" alt="analyticswithsonu" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=AnalyticsWithSonu" alt="AnalyticsWithSonu" /></a> </p>
+
+
+<h3 align="center">A Passionate Data Analytics Aspirant || Exploring Data Science || SQL || Python || Power BI || Turning Data into Insights | From India 🇮🇳</h3>
+<img align="right" alt="coding" width="600" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif">
+
+
 
 - 🔭 **I’m currently working on:** An E-Commerce Sales Dashboard 📊
 - 🌱 **I’m currently learning:** Data Analytics, Python,
